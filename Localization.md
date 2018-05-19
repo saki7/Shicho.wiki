@@ -16,7 +16,7 @@
 
 ## Misc
 
--a 
+- a 
 
 ## About
 
