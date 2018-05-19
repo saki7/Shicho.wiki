@@ -7,12 +7,28 @@
 - a
 
 ## Camera
-
-- a
+- Bokeh Camera：カメラ  
+- DOF Analyzer：
+- Focus & Perspective：焦点と遠近感  
+- Field of view：視野
+- Aperture：絞り  
+- Focal distance：焦点距離  
+- Focal range：焦点範囲  
+- Max blur size：最大ブラーの大きさ  
+- Bokeh：
+- Scale：被写界深度の大きさ  
+- Intensity：
 
 ## Citizen
+- Population：人口  
+- （Dead）：死者数  
+- （Sick）：患者数  
+- （Criminal）：犯罪者数  
+- （Arrested）：逮捕者数
+- Health literacy：健康リテラシー  
+- Call 911：救急車を使う  
+- Stay in bed：ベッドで寝る  
 
-- a
 
 ## 自然
 
