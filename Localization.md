@@ -4,10 +4,17 @@
 
 ## Graphics
 
-- 
-- 
-- 
-
+- Light & Shadow：光と影  
+- Light intensity：光の明るさ  
+- Shadow strength：影の濃さ  
+- Self Shadow mitigation：セルフシャドウ緩和  
+- Postprocessing：ポストプロセッシング  
+- SMAA：SMAA アンチエイリアシング  
+- Film grain：フィルム粒子
+- Scale：フィルム粒子の大きさ
+- Amount（scalar）：粒子の量（絶対値）  
+- Amount（factor）：粒子の量（係数）  
+- Middle range：低輝度／高輝度粒子の中間階調幅
 
 ## Camera
 - Bokeh Camera：カメラ  
