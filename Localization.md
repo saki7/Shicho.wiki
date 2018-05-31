@@ -44,8 +44,20 @@
 
 ## Misc
 
-- a 
+- Crafting UI：UI設定  
+- Master toolbar：マスターツールバー  
+- Master toolbar opacity：マスターツールバー透明度  
+- Shicho opacity：Shicho透明度  
+- Prop marker：プロップマーカー  
+- City view：都市の眺め  
+- District name：地区名表示  
+- Game system interface：ゲームシステムインターフェース  
+- Notifications：通知の有無  
+- Tutorial：チュートリアル表示  
 
 ## About
 
-- a
+- Mod version：Mod バージョン  
+- Game version：ゲーム バージョン  
+- RAM：RAM  
+- VRAM：VRAM
